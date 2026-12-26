@@ -17,14 +17,23 @@
   border: none;
   border: solid 1px #d1d5db;
   cursor: pointer;
+}
 
+#yes:hover {
+  background: #1d4ed8;
+  cursor: pointer;
 }
 
 #no {
   width: 50px;
   height: 30px;
+  background-color: #f3f3f3;
   border: solid 1px #d1d5db;
   cursor: pointer;
+}
+
+#no:hover {
+  background-color: #e6e6e6;
 }
 
 #deleteHead {
@@ -37,7 +46,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  color: rgb(183, 7, 7);
+  color: rgb(233, 89, 89);
   font-size: 22px;
   padding-bottom: 10px;
 }

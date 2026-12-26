@@ -156,8 +156,13 @@
   color: #374151;
 }
 
-#up:hover,
 #cancel:hover {
+  cursor: pointer;
+  background-color: #f9fafb;
+}
+
+#up:hover {
+  background: #1d4ed8;
   cursor: pointer;
 }
 
