@@ -1,0 +1,71 @@
+#deletePopup {
+  width: 300px;
+  height: 160px;
+  border-radius: 14px;
+  background-color: #fff;
+  box-shadow:
+    0 24px 60px -12px rgba(0, 0, 0, 0.35),
+    0 4px 18px rgba(15, 23, 42, 0.12);
+  padding: 10px 15px 5px 15px;
+}
+
+#yes {
+  width: 50px;
+  height: 30px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border: solid 1px #d1d5db;
+  cursor: pointer;
+
+}
+
+#no {
+  width: 50px;
+  height: 30px;
+  border: solid 1px #d1d5db;
+  cursor: pointer;
+}
+
+#deleteHead {
+  height: 30px;
+}
+
+#ask {
+  height: 80px;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(183, 7, 7);
+  font-size: 22px;
+  padding-bottom: 10px;
+}
+
+#deleteButtom {
+  display: flex;
+  justify-content: space-around;
+}
+
+#deleteHead {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+#deleteClose {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  font-size: 26px;
+  line-height: 1;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+#deleteClose:hover {
+  color: #4b5563;
+  background-color: #f3f4f6;
+}

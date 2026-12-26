@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#guide {
+  box-sizing: border-box;
+  height: 58px;
+  width: 100%;
+  padding-left: 32px;
+  padding-right: 32px;
+  border-bottom: solid 1px #fff;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+#guideSystem {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111827;
+}
+
+#guideItem {
+  font-size: 13.5px;
+  color: #5e5e60;
+
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 83%;
+  max-width: 1200px;
+
+}
+
+#title {
+  width: 4em;
+  font-size: 25px;
+  line-height: 1.2em;
+  color: #111827;
+  font-weight: 700;
+}
+
+#manage {
+  display: flex;
+  justify-self: start;
+  align-items: center;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+}
+
+button {
+  height: 36px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+}
+
+#add {
+  border: none;
+  background-color: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+#logout {
+  border: solid 1px #d1d5db;
+  background-color: #fff;
+  color: #374151;
+  padding: 0 14px;
+  cursor: pointer;
+}
+
+#logout:hover {
+  background-color: #f9fafb;
+}
+
+#main {
+  background-color: white;
+  width: 100%;
+  border-radius: 10px;
+  border: solid 1px #e5e7eb;
+}
+
+#bar {
+  height: 69px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  padding-right: 10px;
+  justify-content: space-between;
+}
+
+input {
+  width: 310px;
+  height: 36px;
+  border: solid 1px #d1d5db;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-family: inherit;
+}
+
+#P {
+  padding-left: 16px;
+  padding-right: 16px;
+  box-sizing: border-box;
+  background-color: #f9fafb;
+  height: 44px;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 52px minmax(180px, 1.6fr) minmax(110px, 1fr) 226px 226px 70px 128px;
+  line-height: 44px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+#P>div {
+  padding-left: 10px;
+  padding-right: 10px;
+  box-sizing: border-box;
+}
+
+#count {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+select {
+  width: 132px;
+  height: 36px;
+  border-radius: 6px;
+  padding: 0 28px 0 11px;
+  box-sizing: border-box;
+  border: solid 1px #d1d5db;
+}
+
+#tool {
+  display: flex;
+  gap: 10px;
+}
+
+#search {
+  width: 60px;
+  height: 36px;
+  background-color: #2563eb;
+  border: solid 1px #2563eb;
+  color: #fff;
+}

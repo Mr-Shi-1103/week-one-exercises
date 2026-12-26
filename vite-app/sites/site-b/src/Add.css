@@ -1,0 +1,171 @@
+#curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background-color: rgba(37, 45, 62, 0.52);
+}
+
+#addPopUp {
+  width: 690px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: #fff;
+  box-shadow:
+    0 24px 60px -12px rgba(0, 0, 0, 0.35),
+    0 4px 18px rgba(15, 23, 42, 0.12);
+}
+
+#addHead {
+  width: 100%;
+  height: 72px;
+  box-sizing: border-box;
+  padding: 0 26px 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: solid 1px #eef0f3;
+}
+
+#addTitle {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #111827;
+}
+
+#addClose {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  font-size: 26px;
+  line-height: 1;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+#addClose:hover {
+  color: #4b5563;
+  background-color: #f3f4f6;
+}
+
+#addMain {
+  width: 100%;
+  height: 289px;
+  box-sizing: border-box;
+  padding: 20px 32px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, 71px);
+  grid-template-areas:
+    "bookName bookName"
+    "author stock"
+    "creatAt upDataAt";
+  gap: 18px 22px;
+}
+
+.ADD {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ADD label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #4b5563;
+}
+
+.addInput {
+  display: block;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  padding: 0 14px;
+  box-sizing: border-box;
+  border: solid 1px #d8dde5;
+  border-radius: 8px;
+  outline: none;
+  background-color: #fff;
+  color: #374151;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 22px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.addInput::placeholder {
+  color: #9ca3af;
+}
+
+.addInput:focus {
+  border-color: #5b7cf0;
+  box-shadow: 0 0 0 3px rgba(91, 124, 240, 0.16);
+}
+
+#addBookName {
+  grid-area: bookName;
+}
+
+#addAuthor {
+  grid-area: author;
+}
+
+#addStock {
+  grid-area: stock;
+}
+
+#addCreatAt {
+  grid-area: creatAt;
+}
+
+#addUpdDataAt {
+  grid-area: upDataAt;
+}
+
+#addButtom {
+  width: 100%;
+  height: 69px;
+  box-sizing: border-box;
+  padding: 0 24px 0 24px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 15px;
+  border-radius: 0 0 10px 10px;
+  background-color: #fafafa;
+}
+
+#cancel {
+  font-size: 13px;
+  width: 65px;
+  height: 36px;
+  background-color: white;
+  border: solid 1px #d1d5db;
+  color: #374151;
+}
+
+#up:hover,
+#cancel:hover {
+  cursor: pointer;
+}
+
+#up {
+  font-size: 13px;
+  width: 65px;
+  height: 36px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
